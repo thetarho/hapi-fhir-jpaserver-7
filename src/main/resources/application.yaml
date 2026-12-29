@@ -46,7 +46,7 @@ spring:
     #username: sa
     #password: null
     username: tradmin
-    password: tradmin
+    password: ${DB_PASSWORD:}
     #driverClassName: org.h2.Driver
     driverClassName: org.postgresql.Driver
     max-active: 15
